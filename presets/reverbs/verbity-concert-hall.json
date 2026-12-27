@@ -1,0 +1,11 @@
+{
+  "name": "Verbity Concert Hall",
+  "category": "Reverbs",
+  "algorithm": "Verbity2",
+  "parameters": {
+    "RmSize": 0.78,
+    "Sustain": 0.7,
+    "Mulch": 0.48,
+    "Wetness": 0.42
+  }
+}

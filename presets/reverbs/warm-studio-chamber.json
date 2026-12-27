@@ -1,0 +1,11 @@
+{
+  "name": "Warm Studio Chamber",
+  "category": "Reverbs",
+  "algorithm": "Verbity2",
+  "parameters": {
+    "RmSize": 0.42,
+    "Sustain": 0.46,
+    "Mulch": 0.35,
+    "Wetness": 0.32
+  }
+}

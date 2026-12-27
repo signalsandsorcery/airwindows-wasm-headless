@@ -1,0 +1,12 @@
+{
+  "name": "Tape Pitch Vibrato",
+  "category": "Modulation & Delay",
+  "algorithm": "Vibrato",
+  "parameters": {
+    "Speed": 0.32,
+    "Depth": 0.22,
+    "FMSpeed": 0.38,
+    "FMDepth": 0.1,
+    "Inv/Wet": 1.0
+  }
+}

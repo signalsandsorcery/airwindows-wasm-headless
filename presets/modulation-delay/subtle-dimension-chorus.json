@@ -1,0 +1,10 @@
+{
+  "name": "Subtle Dimension Chorus",
+  "category": "Modulation & Delay",
+  "algorithm": "ChorusEnsemble",
+  "parameters": {
+    "Speed": 0.28,
+    "Range": 0.34,
+    "Dry/Wet": 0.32
+  }
+}

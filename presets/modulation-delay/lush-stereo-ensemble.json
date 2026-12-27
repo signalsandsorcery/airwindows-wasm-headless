@@ -1,0 +1,10 @@
+{
+  "name": "Lush Stereo Ensemble",
+  "category": "Modulation & Delay",
+  "algorithm": "ChorusEnsemble",
+  "parameters": {
+    "Speed": 0.44,
+    "Range": 0.58,
+    "Dry/Wet": 0.52
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Digital Glitter Lo-Fi",
+  "category": "Lo-Fi",
+  "algorithm": "BitGlitter",
+  "parameters": {
+    "Input": 0.55,
+    "Glitter": 0.42,
+    "Output": 0.5,
+    "Dry/Wet": 0.75
+  }
+}

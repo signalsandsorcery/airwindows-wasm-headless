@@ -1,0 +1,11 @@
+{
+  "name": "Punchy Drum Smash",
+  "category": "Dynamics",
+  "algorithm": "Pressure4",
+  "parameters": {
+    "Pressure": 0.64,
+    "Speed": 0.48,
+    "Mewiness": 0.55,
+    "Output Gain": 0.86
+  }
+}

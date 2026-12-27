@@ -1,0 +1,10 @@
+{
+  "name": "Modern Ceiling Clipper",
+  "category": "Clippers & Mastering",
+  "algorithm": "ADClip8",
+  "parameters": {
+    "Boost": 0.22,
+    "Ceiling": 0.883,
+    "Mode": 0.0
+  }
+}

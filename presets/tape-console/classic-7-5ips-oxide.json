@@ -1,0 +1,14 @@
+{
+  "name": "Classic 7.5ips Oxide",
+  "category": "Tape & Console",
+  "algorithm": "IronOxide5",
+  "parameters": {
+    "Input Trim": 0.56,
+    "Tape High": 0.48,
+    "Tape Low": 0.58,
+    "Flutter": 0.28,
+    "Noise": 0.12,
+    "Output Trim": 0.5,
+    "Inv/Dry/Wet": 1.0
+  }
+}

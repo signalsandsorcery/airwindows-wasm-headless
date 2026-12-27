@@ -1,0 +1,12 @@
+{
+  "name": "Galactic Deep Space",
+  "category": "Reverbs",
+  "algorithm": "Galactic",
+  "parameters": {
+    "Replace": 0.62,
+    "Brightness": 0.56,
+    "Detune": 0.48,
+    "Bigness": 0.94,
+    "Dry/Wet": 0.45
+  }
+}

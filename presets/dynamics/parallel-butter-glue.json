@@ -1,0 +1,10 @@
+{
+  "name": "Parallel Butter Glue",
+  "category": "Dynamics",
+  "algorithm": "ButterComp2",
+  "parameters": {
+    "Compress": 0.72,
+    "Output": 0.62,
+    "Dry/Wet": 0.55
+  }
+}

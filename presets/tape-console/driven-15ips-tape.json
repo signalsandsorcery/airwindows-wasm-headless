@@ -1,0 +1,13 @@
+{
+  "name": "Driven 15ips Tape",
+  "category": "Tape & Console",
+  "algorithm": "ToTape6",
+  "parameters": {
+    "Input": 0.68,
+    "Soften": 0.42,
+    "Head B": 0.62,
+    "Flutter": 0.22,
+    "Output": 0.44,
+    "Dry/Wet": 1.0
+  }
+}

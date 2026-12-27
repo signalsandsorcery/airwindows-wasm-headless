@@ -94,3 +94,14 @@ The clipper airwindows graphic is freely distributed by airwindows
 
 the jakarta and fira mono font are both openSIL
 https://tokotype.github.io/plusjakarta-sans/
+
+## Headless WebAssembly FX Build (`WEB_FX_ABI_V1`)
+
+This fork adds a 100% MIT headless WebAssembly build (`airwindows_fx.wasm`, `airwindows_fx.mjs`, and `airwindows_fx.worklet.mjs`) linking **only** `airwin-registry` (`BUILD_JUCE_PLUGIN=OFF`, `BUILD_RACK_PLUGIN=OFF`) and exposing all 516 Airwindows algorithms over `WEB_FX_ABI_V1` (`0x46574601`, `globalThis.webEffects["airwindows-wasm"]`). See [`SOURCE.md`](SOURCE.md) for ABI details.
+
+```bash
+source /path/to/emsdk/emsdk_env.sh
+./scripts/build-wasm.sh
+node scripts/smoke-test-wasm.mjs
+```
+

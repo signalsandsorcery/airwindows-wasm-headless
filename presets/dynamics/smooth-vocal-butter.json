@@ -1,0 +1,10 @@
+{
+  "name": "Smooth Vocal Butter",
+  "category": "Dynamics",
+  "algorithm": "ButterComp2",
+  "parameters": {
+    "Compress": 0.38,
+    "Output": 0.56,
+    "Dry/Wet": 1.0
+  }
+}

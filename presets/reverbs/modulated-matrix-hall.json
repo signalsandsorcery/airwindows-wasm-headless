@@ -1,0 +1,14 @@
+{
+  "name": "Modulated Matrix Hall",
+  "category": "Reverbs",
+  "algorithm": "MatrixVerb",
+  "parameters": {
+    "Filter": 0.74,
+    "Damping": 0.32,
+    "Speed": 0.38,
+    "Vibrato": 0.24,
+    "RmSize": 0.66,
+    "Flavor": 0.52,
+    "Dry/Wet": 0.38
+  }
+}

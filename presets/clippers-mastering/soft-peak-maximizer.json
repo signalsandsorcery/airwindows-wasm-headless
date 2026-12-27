@@ -1,0 +1,11 @@
+{
+  "name": "Soft Peak Maximizer",
+  "category": "Clippers & Mastering",
+  "algorithm": "ADClip7",
+  "parameters": {
+    "Boost": 0.16,
+    "Soften": 0.72,
+    "Enhance": 0.32,
+    "Mode": 0.0
+  }
+}

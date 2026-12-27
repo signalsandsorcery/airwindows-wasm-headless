@@ -1,0 +1,11 @@
+{
+  "name": "Glue Bus Compressor",
+  "category": "Dynamics",
+  "algorithm": "Pressure4",
+  "parameters": {
+    "Pressure": 0.32,
+    "Speed": 0.3,
+    "Mewiness": 0.75,
+    "Output Gain": 0.92
+  }
+}

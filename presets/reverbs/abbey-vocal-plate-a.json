@@ -1,0 +1,12 @@
+{
+  "name": "Abbey Vocal Plate A",
+  "category": "Reverbs",
+  "algorithm": "kPlateA",
+  "parameters": {
+    "InputPad": 0.85,
+    "Damping": 0.44,
+    "Low Cut": 0.68,
+    "Predelay": 0.16,
+    "Wetness": 0.34
+  }
+}

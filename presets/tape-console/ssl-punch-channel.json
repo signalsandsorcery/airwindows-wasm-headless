@@ -1,0 +1,10 @@
+{
+  "name": "SSL Punch Channel",
+  "category": "Tape & Console",
+  "algorithm": "Channel9",
+  "parameters": {
+    "Console Type": 0.55,
+    "Drive": 0.44,
+    "Output": 0.9
+  }
+}
