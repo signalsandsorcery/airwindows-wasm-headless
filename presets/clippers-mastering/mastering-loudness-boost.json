@@ -1,0 +1,11 @@
+{
+  "name": "Mastering Loudness Boost",
+  "category": "Clippers & Mastering",
+  "algorithm": "ADClip7",
+  "parameters": {
+    "Boost": 0.28,
+    "Soften": 0.48,
+    "Enhance": 0.44,
+    "Mode": 0.0
+  }
+}

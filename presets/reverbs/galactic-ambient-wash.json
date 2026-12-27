@@ -1,0 +1,12 @@
+{
+  "name": "Galactic Ambient Wash",
+  "category": "Reverbs",
+  "algorithm": "Galactic",
+  "parameters": {
+    "Replace": 0.82,
+    "Brightness": 0.7,
+    "Detune": 0.65,
+    "Bigness": 1.0,
+    "Dry/Wet": 0.72
+  }
+}

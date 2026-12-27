@@ -1,0 +1,13 @@
+{
+  "name": "Warm Master Tape",
+  "category": "Tape & Console",
+  "algorithm": "ToTape6",
+  "parameters": {
+    "Input": 0.54,
+    "Soften": 0.52,
+    "Head B": 0.46,
+    "Flutter": 0.16,
+    "Output": 0.5,
+    "Dry/Wet": 1.0
+  }
+}

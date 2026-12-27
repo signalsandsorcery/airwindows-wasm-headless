@@ -71,6 +71,67 @@ if (MSVC)
 endif()
 target_include_directories(airwin-registry PUBLIC src)
 
+if(EMSCRIPTEN)
+    target_compile_options(airwin-registry PRIVATE -O3 -msimd128)
+    set(_default_build_wasm ON)
+else()
+    set(_default_build_wasm OFF)
+endif()
+option(BUILD_HEADLESS_WASM "Build MIT-only headless Airwindows WebAssembly FX module" ${_default_build_wasm})
+
+if(${BUILD_HEADLESS_WASM})
+    if(BUILD_JUCE_PLUGIN OR BUILD_RACK_PLUGIN)
+        message(FATAL_ERROR "BUILD_HEADLESS_WASM compiles ONLY the MIT airwin-registry core and must not be combined with GPLv3 JUCE or VCV Rack targets.")
+    endif()
+
+    set(AIRWINDOWS_WASM_SOURCE_COMMIT "unknown" CACHE STRING "Source commit hash embedded in wasm_fx_source_info()")
+    set(AIRWINDOWS_WASM_SOURCE_URL "https://github.com/signalsandsorcery/airwindows-wasm-headless" CACHE STRING "Source repository URL")
+
+    add_executable(airwindows_fx
+        src/airwindows_wasm_abi.cpp
+    )
+
+    # Link strictly the 100% MIT airwin-registry library alone (never JUCE or VCV Rack).
+    target_link_libraries(airwindows_fx PRIVATE airwin-registry)
+
+    target_compile_definitions(airwindows_fx PRIVATE
+        AIRWINDOWS_WASM_SOURCE_COMMIT="${AIRWINDOWS_WASM_SOURCE_COMMIT}"
+        AIRWINDOWS_WASM_SOURCE_URL="${AIRWINDOWS_WASM_SOURCE_URL}"
+    )
+
+    target_compile_options(airwindows_fx PRIVATE -O3)
+
+    if(EMSCRIPTEN)
+        target_compile_options(airwindows_fx PRIVATE -msimd128)
+        set_target_properties(airwindows_fx PROPERTIES
+            OUTPUT_NAME "airwindows_fx"
+            SUFFIX ".mjs"
+        )
+
+        target_link_options(airwindows_fx PRIVATE
+            -O3
+            -msimd128
+            -sINITIAL_MEMORY=67108864
+            -sALLOW_MEMORY_GROWTH=0
+            -sSTACK_SIZE=2097152
+            -sMODULARIZE=1
+            -sEXPORT_ES6=1
+            -sEXPORT_NAME=createAirwindowsFx
+            -sENVIRONMENT=web,webview,worker,worklet,node
+            -sNO_EXIT_RUNTIME=1
+            -sFILESYSTEM=0
+            -sEXPORTED_FUNCTIONS=['_malloc','_free','_wasm_fx_get_block_size','_wasm_fx_create','_wasm_fx_destroy','_wasm_fx_load_preset','_wasm_fx_param_count','_wasm_fx_param_name','_wasm_fx_set_param','_wasm_fx_get_param','_wasm_fx_process_32','_wasm_fx_source_info','_wasm_fx_algorithm_count','_wasm_fx_algorithm_name']
+            -sEXPORTED_RUNTIME_METHODS=['HEAPF32','HEAPU8','UTF8ToString','stringToUTF8','lengthBytesUTF8']
+        )
+
+        configure_file(
+            ${CMAKE_CURRENT_SOURCE_DIR}/src/airwindows_fx.worklet.mjs
+            ${CMAKE_CURRENT_BINARY_DIR}/airwindows_fx.worklet.mjs
+            COPYONLY
+        )
+    endif()
+endif()
+
 if (${BUILD_RACK_PLUGIN})
     set(PLUGIN_NAME ${PROJECT_NAME})
     set(ADDITIONAL_PLUGIN_DISTRIBUTABLES res LICENSE.md README.md)
@@ -103,3 +164,4 @@ if (${BUILD_JUCE_PLUGIN})
 
     add_subdirectory(src-juce)
 endif()
+

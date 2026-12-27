@@ -1,0 +1,10 @@
+{
+  "name": "Neve Console Bus",
+  "category": "Tape & Console",
+  "algorithm": "Channel9",
+  "parameters": {
+    "Console Type": 0.05,
+    "Drive": 0.36,
+    "Output": 0.92
+  }
+}

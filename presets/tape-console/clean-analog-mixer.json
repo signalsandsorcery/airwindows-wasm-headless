@@ -1,0 +1,9 @@
+{
+  "name": "Clean Analog Mixer",
+  "category": "Tape & Console",
+  "algorithm": "Mackity",
+  "parameters": {
+    "In Trim": 0.22,
+    "Out Pad": 0.92
+  }
+}

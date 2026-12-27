@@ -1,0 +1,12 @@
+{
+  "name": "Gold Foil Plate 140",
+  "category": "Reverbs",
+  "algorithm": "kPlate140",
+  "parameters": {
+    "Input": 0.85,
+    "Regen": 0.58,
+    "DeRez": 0.82,
+    "Predlay": 0.12,
+    "Wetness": 0.35
+  }
+}

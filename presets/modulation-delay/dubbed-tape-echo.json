@@ -1,0 +1,13 @@
+{
+  "name": "Dubbed Tape Echo",
+  "category": "Modulation & Delay",
+  "algorithm": "TapeDelay2",
+  "parameters": {
+    "Time": 0.78,
+    "Regen": 0.64,
+    "Freq": 0.46,
+    "Reso": 0.32,
+    "Flutter": 0.36,
+    "Dry/Wet": 0.52
+  }
+}

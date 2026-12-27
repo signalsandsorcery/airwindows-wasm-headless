@@ -1,0 +1,11 @@
+{
+  "name": "8-Bit Console Crush",
+  "category": "Lo-Fi",
+  "algorithm": "DeRez2",
+  "parameters": {
+    "Rate": 0.34,
+    "Rez": 0.38,
+    "Hard": 0.84,
+    "Dry/Wet": 1.0
+  }
+}

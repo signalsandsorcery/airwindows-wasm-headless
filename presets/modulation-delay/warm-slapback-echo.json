@@ -1,0 +1,13 @@
+{
+  "name": "Warm Slapback Echo",
+  "category": "Modulation & Delay",
+  "algorithm": "TapeDelay2",
+  "parameters": {
+    "Time": 0.98,
+    "Regen": 0.22,
+    "Freq": 0.58,
+    "Reso": 0.14,
+    "Flutter": 0.18,
+    "Dry/Wet": 0.42
+  }
+}

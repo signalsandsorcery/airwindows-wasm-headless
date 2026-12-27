@@ -17,3 +17,6 @@ cmake-build*
 ignore/
 minst.sh
 .vscode/
+build-wasm/
+dist-web/
+

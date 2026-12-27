@@ -1,0 +1,12 @@
+{
+  "name": "Tight Snare Plate A",
+  "category": "Reverbs",
+  "algorithm": "kPlateA",
+  "parameters": {
+    "InputPad": 0.8,
+    "Damping": 0.72,
+    "Low Cut": 0.55,
+    "Predelay": 0.06,
+    "Wetness": 0.28
+  }
+}

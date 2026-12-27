@@ -1,0 +1,9 @@
+{
+  "name": "Overdriven Mackie Gain",
+  "category": "Tape & Console",
+  "algorithm": "Mackity",
+  "parameters": {
+    "In Trim": 0.62,
+    "Out Pad": 0.52
+  }
+}

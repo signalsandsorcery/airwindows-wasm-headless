@@ -1,0 +1,11 @@
+{
+  "name": "12-Bit Sampler Crunch",
+  "category": "Lo-Fi",
+  "algorithm": "DeRez2",
+  "parameters": {
+    "Rate": 0.62,
+    "Rez": 0.58,
+    "Hard": 0.65,
+    "Dry/Wet": 0.85
+  }
+}
