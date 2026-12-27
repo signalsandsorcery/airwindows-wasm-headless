@@ -492,6 +492,7 @@ def main() -> int:
                 "category": cat,
                 "role": role,
                 "algorithm": algo,
+                "fxpPath": rel_path,
                 "presetPath": rel_path,
                 "sizeBytes": len(raw),
                 "sha256": sha256_bytes(raw),
