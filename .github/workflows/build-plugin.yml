@@ -24,6 +24,7 @@ defaults:
 jobs:
 
   modify-plugin-version:
+    if: github.repository_owner == 'baconpaul' # the original project's own builds
     name: Modify plugin version
     runs-on: ubuntu-latest
     steps:

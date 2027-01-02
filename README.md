@@ -1,3 +1,8 @@
+> **This is a fork of [baconpaul/airwin2rack](https://github.com/baconpaul/airwin2rack) that adds a headless WebAssembly build** of
+> the Airwindows effects for AudioWorklet hosts, under the same MIT licence. It is not
+> affiliated with or endorsed by Airwindows or airwin2rack. What it contains and how to build it: [SOURCE.md](SOURCE.md). Everything
+> below is the original project's README, with a section on this build added.
+
 # All the Airwindows Consolidated
 
 

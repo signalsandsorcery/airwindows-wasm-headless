@@ -22,6 +22,7 @@ defaults:
 
 jobs:
   build_plugin:
+    if: github.repository_owner == 'baconpaul' # the original project's own builds
     name: DAW Build - ${{ matrix.name }}
     runs-on: ${{ matrix.os }}
     # the azure credential only trusts jobs in this environment
@@ -186,6 +187,7 @@ jobs:
 
 
   build_plugin_docker:
+    if: github.repository_owner == 'baconpaul' # the original project's own builds
     name: Docker Build Ubuntu22 ${{ matrix.arch }}
     runs-on: ${{ matrix.os }}
     strategy:
